@@ -1,0 +1,5 @@
+{
+    "bot_token": "8765686631:AAH9kUSRhwJrZVxAB77YwGAOp9B06YeG8Ic",
+    "admin_ids": [8159238058]
+
+}
